@@ -1,3 +1,5 @@
+import 'package:flutter/material.dart';
+
 import '../models/portfolio_models.dart';
 
 class PortfolioRepository {
@@ -63,6 +65,9 @@ class PortfolioRepository {
         AppScreenItem(
           label: LocalizedText(en: 'Home (Light)', ar: 'الرئيسية (فاتح)'),
           assetPath: 'assets/projects/evently/home_light.png',
+          statusBarColor: Color(0xFFF4F7FF),
+          bottomBarColor: Color(0xFFFFFFFF),
+          darkStatusIcons: true,
         ),
         AppScreenItem(
           label: LocalizedText(
@@ -70,18 +75,28 @@ class PortfolioRepository {
             ar: 'الرئيسية (داكن / عربي)',
           ),
           assetPath: 'assets/projects/evently/home_dark_ar.png',
+          statusBarColor: Color(0xFF000F30),
+          bottomBarColor: Color(0xFF000F30),
         ),
         AppScreenItem(
           label: LocalizedText(en: 'Create Event', ar: 'إنشاء فعالية'),
           assetPath: 'assets/projects/evently/create_event.png',
+          statusBarColor: Color(0xFF001440),
+          bottomBarColor: Color(0xFF000F30),
         ),
         AppScreenItem(
           label: LocalizedText(en: 'Login', ar: 'تسجيل الدخول'),
           assetPath: 'assets/projects/evently/login.png',
+          statusBarColor: Color(0xFFF4F7FF),
+          bottomBarColor: Color(0xFFF4F7FF),
+          darkStatusIcons: true,
         ),
         AppScreenItem(
           label: LocalizedText(en: 'Personalize', ar: 'التخصيص'),
           assetPath: 'assets/projects/evently/onboarding.png',
+          statusBarColor: Color(0xFFF4F7FF),
+          bottomBarColor: Color(0xFFF4F7FF),
+          darkStatusIcons: true,
         ),
       ],
     ),
@@ -135,22 +150,32 @@ class PortfolioRepository {
         AppScreenItem(
           label: LocalizedText(en: 'News Feed', ar: 'الأخبار'),
           assetPath: 'assets/projects/news/news_feed.png',
+          statusBarColor: Color(0xFF171717),
+          bottomBarColor: Color(0xFF171717),
         ),
         AppScreenItem(
           label: LocalizedText(en: 'Categories', ar: 'الأقسام'),
           assetPath: 'assets/projects/news/categories.png',
+          statusBarColor: Color(0xFF171717),
+          bottomBarColor: Color(0xFF171717),
         ),
         AppScreenItem(
           label: LocalizedText(en: 'Article Preview', ar: 'معاينة المقال'),
           assetPath: 'assets/projects/news/article_preview.png',
+          statusBarColor: Color(0xFF101010),
+          bottomBarColor: Color(0xFF101010),
         ),
         AppScreenItem(
           label: LocalizedText(en: 'Drawer', ar: 'القائمة'),
           assetPath: 'assets/projects/news/drawer.png',
+          statusBarColor: Color(0xFF171717),
+          bottomBarColor: Color(0xFF171717),
         ),
         AppScreenItem(
           label: LocalizedText(en: 'Splash', ar: 'البداية'),
           assetPath: 'assets/projects/news/splash.png',
+          statusBarColor: Color(0xFF171717),
+          bottomBarColor: Color(0xFF171717),
         ),
       ],
     ),
@@ -204,6 +229,9 @@ class PortfolioRepository {
         AppScreenItem(
           label: LocalizedText(en: 'Discover', ar: 'استكشاف'),
           assetPath: 'assets/projects/movies/onboarding_1.png',
+          statusBarColor: Color(0xFF090D16),
+          bottomBarColor: Color(0xFF080B14),
+          imageFit: BoxFit.cover,
           overlay: ScreenOverlayInfo(
             badge: 'Movies Catalog',
             title: LocalizedText(
@@ -220,6 +248,9 @@ class PortfolioRepository {
         AppScreenItem(
           label: LocalizedText(en: 'Watchlist', ar: 'قائمة المشاهدة'),
           assetPath: 'assets/projects/movies/onboarding_2.png',
+          statusBarColor: Color(0xFF092A38),
+          bottomBarColor: Color(0xFF080B14),
+          imageFit: BoxFit.cover,
           overlay: ScreenOverlayInfo(
             badge: 'IMDb ★ 8.4 • Action',
             title: LocalizedText(
@@ -236,6 +267,9 @@ class PortfolioRepository {
         AppScreenItem(
           label: LocalizedText(en: 'Genres', ar: 'التصنيفات'),
           assetPath: 'assets/projects/movies/onboarding_3.png',
+          statusBarColor: Color(0xFF2B0D09),
+          bottomBarColor: Color(0xFF080B14),
+          imageFit: BoxFit.cover,
           overlay: ScreenOverlayInfo(
             badge: 'Search & Filter',
             title: LocalizedText(
@@ -252,6 +286,9 @@ class PortfolioRepository {
         AppScreenItem(
           label: LocalizedText(en: 'Profile & Auth', ar: 'الحساب'),
           assetPath: 'assets/projects/movies/onboarding_4.png',
+          statusBarColor: Color(0xFF2B1810),
+          bottomBarColor: Color(0xFF080B14),
+          imageFit: BoxFit.cover,
           overlay: ScreenOverlayInfo(
             badge: 'Firebase Auth',
             title: LocalizedText(
@@ -315,18 +352,26 @@ class PortfolioRepository {
         AppScreenItem(
           label: LocalizedText(en: 'Quran Reader', ar: 'القرآن الكريم'),
           assetPath: 'assets/projects/islami/quran_tab.png',
+          statusBarColor: Color(0xFF1F1B16),
+          bottomBarColor: Color(0xFFB7935F),
         ),
         AppScreenItem(
           label: LocalizedText(en: 'Hadith Tab', ar: 'الأحاديث'),
           assetPath: 'assets/projects/islami/hadith_tab.png',
+          statusBarColor: Color(0xFF221E19),
+          bottomBarColor: Color(0xFFB7935F),
         ),
         AppScreenItem(
           label: LocalizedText(en: 'Digital Sebha', ar: 'السبحة'),
           assetPath: 'assets/projects/islami/sebha_tab.png',
+          statusBarColor: Color(0xFF211D17),
+          bottomBarColor: Color(0xFFB7935F),
         ),
         AppScreenItem(
           label: LocalizedText(en: 'Onboarding', ar: 'الترحيب'),
           assetPath: 'assets/projects/islami/onboarding.png',
+          statusBarColor: Color(0xFF202020),
+          bottomBarColor: Color(0xFF202020),
         ),
       ],
     ),
@@ -373,18 +418,26 @@ class PortfolioRepository {
         AppScreenItem(
           label: LocalizedText(en: 'Explore Earth', ar: 'كوكب الأرض'),
           assetPath: 'assets/projects/spaace/explore_earth.png',
+          statusBarColor: Color(0xFF070A0C),
+          bottomBarColor: Color(0xFF0E0E0E),
         ),
         AppScreenItem(
           label: LocalizedText(en: 'Explore Mars', ar: 'كوكب المريخ'),
           assetPath: 'assets/projects/spaace/explore_mars.png',
+          statusBarColor: Color(0xFF070A0C),
+          bottomBarColor: Color(0xFF0E0E0E),
         ),
         AppScreenItem(
           label: LocalizedText(en: 'Explore Saturn', ar: 'كوكب زحل'),
           assetPath: 'assets/projects/spaace/explore_saturn.png',
+          statusBarColor: Color(0xFF070A0C),
+          bottomBarColor: Color(0xFF0E0E0E),
         ),
         AppScreenItem(
           label: LocalizedText(en: 'Launch Home', ar: 'الرئيسية'),
           assetPath: 'assets/projects/spaace/home.png',
+          statusBarColor: Color(0xFF0E0E0E),
+          bottomBarColor: Color(0xFF0E0E0E),
         ),
       ],
     ),

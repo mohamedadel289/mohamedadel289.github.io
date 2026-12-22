@@ -24,7 +24,7 @@ class PhoneMockupWidget extends StatelessWidget {
   }) {
     showDialog<void>(
       context: context,
-      barrierColor: Colors.black.withValues(alpha: 0.88),
+      barrierColor: Colors.black.withValues(alpha: 0.9),
       builder: (ctx) {
         return Dialog(
           backgroundColor: Colors.transparent,
@@ -40,10 +40,11 @@ class PhoneMockupWidget extends StatelessWidget {
                       borderRadius: BorderRadius.circular(18),
                       child: InteractiveViewer(
                         minScale: 0.8,
-                        maxScale: 3.5,
+                        maxScale: 4.0,
                         child: Image.asset(
                           assetPath,
                           fit: BoxFit.contain,
+                          filterQuality: FilterQuality.medium,
                         ),
                       ),
                     ),
@@ -82,16 +83,24 @@ class PhoneMockupWidget extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final p = context.palette;
-    final safeIdx =
-        activeIndex < project.screens.length ? activeIndex : 0;
+    final safeIdx = activeIndex < project.screens.length ? activeIndex : 0;
     final activeScreen = project.screens[safeIdx];
     final caption =
         '${project.title.of(isAr)} — ${activeScreen.label.of(isAr)}';
 
+    final statusIconColor = activeScreen.darkStatusIcons
+        ? const Color(0xFF0F172A)
+        : Colors.white.withValues(alpha: 0.92);
+
+    final homeBarIndicatorColor =
+        activeScreen.bottomBarColor.computeLuminance() > 0.5
+            ? const Color(0xFF0F172A).withValues(alpha: 0.28)
+            : Colors.white.withValues(alpha: 0.35);
+
     return Column(
       mainAxisSize: MainAxisSize.min,
       children: [
-        // Realistic Mobile Phone Frame
+        // Realistic Mobile Hardware Frame with Dedicated Safe-Area Status Bar
         MouseRegion(
           cursor: SystemMouseCursors.zoomIn,
           child: GestureDetector(
@@ -101,62 +110,135 @@ class PhoneMockupWidget extends StatelessWidget {
               caption: caption,
             ),
             child: Container(
-              width: 246,
-              height: 505,
-              padding: const EdgeInsets.all(10),
+              width: 268,
+              padding: const EdgeInsets.all(9),
               decoration: BoxDecoration(
-                color: const Color(0xFF090D16),
+                color: const Color(0xFF0B101B),
                 borderRadius: BorderRadius.circular(38),
                 border: Border.all(
-                  color: const Color(0xFF2B394F),
-                  width: 3,
+                  color: const Color(0xFF334155),
+                  width: 2.5,
                 ),
                 boxShadow: [
                   BoxShadow(
                     color: p.accentCyan.withValues(alpha: 0.16),
-                    blurRadius: 40,
+                    blurRadius: 42,
                     offset: const Offset(0, 18),
                   ),
                   BoxShadow(
                     color: Colors.black.withValues(alpha: 0.55),
-                    blurRadius: 25,
+                    blurRadius: 26,
                     offset: const Offset(0, 12),
                   ),
                 ],
               ),
               child: ClipRRect(
-                borderRadius: BorderRadius.circular(28),
-                child: Stack(
-                  fit: StackFit.expand,
+                borderRadius: BorderRadius.circular(29),
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
                   children: [
-                    AnimatedSwitcher(
-                      duration: const Duration(milliseconds: 280),
-                      child: Image.asset(
-                        activeScreen.assetPath,
-                        key: ValueKey(activeScreen.assetPath),
-                        fit: BoxFit.cover,
-                        width: double.infinity,
-                        height: double.infinity,
+                    // 1) Dedicated Safe-Area Status Bar ABOVE the screenshot (zero overlap!)
+                    AnimatedContainer(
+                      duration: const Duration(milliseconds: 220),
+                      height: 28,
+                      color: activeScreen.statusBarColor,
+                      padding: const EdgeInsets.symmetric(horizontal: 14),
+                      child: Directionality(
+                        textDirection: TextDirection.ltr,
+                        child: Row(
+                          children: [
+                            Expanded(
+                              child: Text(
+                                '9:41',
+                                style: TextStyle(
+                                  color: statusIconColor,
+                                  fontSize: 10.5,
+                                  fontWeight: FontWeight.w700,
+                                  letterSpacing: -0.2,
+                                ),
+                              ),
+                            ),
+                            // Sleek Dynamic Island inside status bar strip
+                            Container(
+                              width: 62,
+                              height: 15,
+                              decoration: BoxDecoration(
+                                color: const Color(0xFF05070C),
+                                borderRadius: BorderRadius.circular(99),
+                                border: Border.all(
+                                  color: Colors.white.withValues(alpha: 0.1),
+                                  width: 0.8,
+                                ),
+                              ),
+                            ),
+                            Expanded(
+                              child: Row(
+                                mainAxisAlignment: MainAxisAlignment.end,
+                                children: [
+                                  Icon(
+                                    Icons.signal_cellular_alt_rounded,
+                                    size: 11.5,
+                                    color: statusIconColor,
+                                  ),
+                                  const SizedBox(width: 3),
+                                  Icon(
+                                    Icons.wifi_rounded,
+                                    size: 11.5,
+                                    color: statusIconColor,
+                                  ),
+                                  const SizedBox(width: 3),
+                                  Icon(
+                                    Icons.battery_full_rounded,
+                                    size: 12,
+                                    color: statusIconColor,
+                                  ),
+                                ],
+                              ),
+                            ),
+                          ],
+                        ),
                       ),
                     ),
-                    if (activeScreen.overlay != null)
-                      _MoviesOverlayWidget(
-                        overlay: activeScreen.overlay!,
-                        isAr: isAr,
-                      ),
-                    // Dynamic Island Notch
-                    Align(
-                      alignment: Alignment.topCenter,
-                      child: Container(
-                        margin: const EdgeInsets.only(top: 7),
-                        width: 72,
-                        height: 18,
-                        decoration: BoxDecoration(
-                          color: const Color(0xFF04060B),
-                          borderRadius: BorderRadius.circular(99),
-                          border: Border.all(
-                            color: Colors.white.withValues(alpha: 0.08),
+
+                    // 2) Full Uncropped 786x1704 App Screen with Mipmap High Clarity
+                    AspectRatio(
+                      aspectRatio: 786 / 1704,
+                      child: Stack(
+                        fit: StackFit.expand,
+                        children: [
+                          AnimatedSwitcher(
+                            duration: const Duration(milliseconds: 240),
+                            child: Image.asset(
+                              activeScreen.assetPath,
+                              key: ValueKey(activeScreen.assetPath),
+                              fit: activeScreen.imageFit,
+                              filterQuality: FilterQuality.medium,
+                              width: double.infinity,
+                              height: double.infinity,
+                            ),
                           ),
+                          if (activeScreen.overlay != null)
+                            _MoviesOverlayWidget(
+                              overlay: activeScreen.overlay!,
+                              isAr: isAr,
+                            ),
+                        ],
+                      ),
+                    ),
+
+                    // 3) Dedicated Bottom Home-Indicator Safe Strip (prevents bottom nav corner clipping)
+                    AnimatedContainer(
+                      duration: const Duration(milliseconds: 220),
+                      height: 13,
+                      width: double.infinity,
+                      color: activeScreen.bottomBarColor,
+                      alignment: Alignment.center,
+                      child: Container(
+                        width: 78,
+                        height: 3.5,
+                        decoration: BoxDecoration(
+                          color: homeBarIndicatorColor,
+                          borderRadius: BorderRadius.circular(99),
                         ),
                       ),
                     ),

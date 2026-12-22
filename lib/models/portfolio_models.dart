@@ -1,3 +1,5 @@
+import 'package:flutter/material.dart';
+
 class LocalizedText {
   final String en;
   final String ar;
@@ -24,11 +26,19 @@ class ScreenOverlayInfo {
 class AppScreenItem {
   final LocalizedText label;
   final String assetPath;
+  final Color statusBarColor;
+  final Color bottomBarColor;
+  final bool darkStatusIcons;
+  final BoxFit imageFit;
   final ScreenOverlayInfo? overlay;
 
   const AppScreenItem({
     required this.label,
     required this.assetPath,
+    this.statusBarColor = const Color(0xFF0E1117),
+    this.bottomBarColor = const Color(0xFF0E1117),
+    this.darkStatusIcons = false,
+    this.imageFit = BoxFit.fill,
     this.overlay,
   });
 }
