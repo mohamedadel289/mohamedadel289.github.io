@@ -369,8 +369,8 @@ class _MetaLine extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final p = context.palette;
-    return RichText(
-      text: TextSpan(
+    return Text.rich(
+      TextSpan(
         style: TextStyle(fontSize: 13.5, color: p.textSecondary),
         children: [
           TextSpan(

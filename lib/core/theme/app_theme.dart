@@ -116,6 +116,7 @@ class AppTheme {
     const p = PortfolioPalette.dark;
     return ThemeData(
       useMaterial3: true,
+      fontFamily: 'Cairo',
       brightness: Brightness.dark,
       scaffoldBackgroundColor: p.bgPrimary,
       colorScheme: const ColorScheme.dark(
@@ -131,6 +132,7 @@ class AppTheme {
     const p = PortfolioPalette.light;
     return ThemeData(
       useMaterial3: true,
+      fontFamily: 'Cairo',
       brightness: Brightness.light,
       scaffoldBackgroundColor: p.bgPrimary,
       colorScheme: const ColorScheme.light(
