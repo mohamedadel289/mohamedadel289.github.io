@@ -89084,7 +89084,7 @@ q=a.b.ga3()==="ar"?"\u0627\u0644\u0628\u0631\u064a\u062f \u0627\u0644\u0625\u064
 p=a.b.ga3()==="ar"?"\u0627\u0644\u0647\u0627\u062a\u0641 / \u0648\u0627\u062a\u0633\u0627\u0628":"Phone / WhatsApp"
 o=a.b.ga3()==="ar"?"\u0627\u0644\u0645\u0648\u0642\u0639 \u0648\u0625\u0645\u0643\u0627\u0646\u064a\u0629 \u0627\u0644\u0627\u0646\u062a\u0642\u0627\u0644":"Location & Mobility"
 n=a.b.ga3()==="ar"?"\u0642\u0646\u0627\u060c \u0645\u0635\u0631 \u2022 \u0645\u062a\u0627\u062d \u0644\u0644\u0627\u0646\u062a\u0642\u0627\u0644 (\u0627\u0644\u0642\u0627\u0647\u0631\u0629 / \u0627\u0644\u0625\u0633\u0643\u0646\u062f\u0631\u064a\u0629 / \u0627\u0644\u062e\u0644\u064a\u062c) \u0648\u0627\u0644\u0639\u0645\u0644 \u0639\u0646 \u0628\u064f\u0639\u062f":"Qena, Egypt \u2022 Open to Relocation (Cairo / Alex / Gulf) & Remote"
-return A.bU(A.b([l,B.cm,s,B.cD,r,B.Hu,new A.qs(B.qp,q,"mohamed.adel.abdel.elaty@gmail.com",new A.anF(a),!1,m),B.cD,new A.qs(B.On,p,"+20 102 418 2087",new A.anG(a),!0,m),B.cD,new A.qs(B.qr,"LinkedIn","linkedin.com/in/mohamed-adel-abdel-elaty",new A.anH(a),!1,m),B.cD,new A.qs(B.Op,o,n,m,!1,m)],t.p),B.Y,m,B.u,B.A)},
+return A.bU(A.b([l,B.cm,s,B.cD,r,B.Hu,new A.qs(B.qp,q,"mohamed.adel.abdel.elaty@gmail.com",new A.anF(a),!1,m),B.cD,new A.qs(B.On,p,"+20 102 418 2087 \u2022 @mohamedadel8887",new A.anG(a),!0,m),B.cD,new A.qs(B.qr,"LinkedIn","linkedin.com/in/mohamed-adel-abdel-elaty",new A.anH(a),!1,m),B.cD,new A.qs(B.Op,o,n,m,!1,m)],t.p),B.Y,m,B.u,B.A)},
 LS(a,b){var s,r,q,p,o,n=this,m=null,l=new A.anE(b),k=A.bj(18),j=A.cD(b.e,1),i=a.b.ga3()==="ar"?"\u0623\u0631\u0633\u0644 \u0631\u0633\u0627\u0644\u0629 \u0633\u0631\u064a\u0639\u0629":"Send a Quick Message"
 i=A.ad(i,m,m,m,A.aG(m,m,b.r,m,m,m,m,m,m,m,m,18,m,m,B.aa,m,m,!0,m,m,m,m,m,m,m,m),m,m)
 s=a.b.ga3()==="ar"?"\u0627\u0644\u0627\u0633\u0645 / \u0627\u0644\u0634\u0631\u0643\u0629":"Your Name / Company"
@@ -89112,7 +89112,7 @@ A.anF.prototype={
 $0(){return this.a.eq("mailto:mohamed.adel.abdel.elaty@gmail.com")},
 $S:0}
 A.anG.prototype={
-$0(){return this.a.eq("https://wa.me/201024182087")},
+$0(){return this.a.eq("https://wa.me/mohamedadel8887?s=t")},
 $S:0}
 A.anH.prototype={
 $0(){return this.a.eq(u.E)},
@@ -89143,13 +89143,14 @@ A.anC.prototype={
 $0(){return this.a.afY(this.b)},
 $S:0}
 A.anD.prototype={
-$0(){var s,r,q=this.a,p=B.d.eu(q.e.a.a)
-if(p.length===0)p="Recruiter"
-s=B.d.eu(q.f.a.a)
+$0(){var s,r,q,p="https://wa.me/mohamedadel8887?s=t",o=this.a,n=B.d.eu(o.e.a.a)
+if(n.length===0)n="Recruiter"
+s=B.d.eu(o.f.a.a)
 if(s.length===0)s="Flutter Developer Opportunity"
-r=B.d.eu(q.r.a.a)
+r=B.d.eu(o.r.a.a)
 if(r.length===0)r="Hi Mohamed, I viewed your Flutter Web portfolio and would like to connect."
-this.b.eq("https://wa.me/201024182087?text="+A.k0(2,"*"+s+"*\nFrom: "+p+"\n\n"+r,B.ae,!1))
+q=B.d.q(p,"?")?"&":"?"
+this.b.eq(p+q+"text="+A.k0(2,"*"+s+"*\nFrom: "+n+"\n\n"+r,B.ae,!1))
 return null},
 $S:0}
 A.qs.prototype={
@@ -89236,7 +89237,7 @@ l=A.y8(B.OW,A.ad(b.b.ga3()==="ar"?"\u0627\u0633\u062a\u0639\u0631\u0636 \u0627\u
 k=A.ayU(q,q,c.c,q,q,q,q,q,q,c.r,q,q,B.NK,q,new A.cw(A.bj(13),B.t),new A.aN(k,1,B.z,-1),q,q,q,q)
 l=A.eN(B.aQ,A.b([l,A.Pm(B.OO,A.ad(b.b.ga3()==="ar"?"\u0639\u0631\u0636 / \u062a\u062d\u0645\u064a\u0644 \u0627\u0644\u0640 CV":"View / Download CV",q,q,q,B.HV,q,q),new A.a9i(b),k)],j),B.bp,12,12)
 k=b.b.ga3()==="ar"?"\u0646\u0633\u062e \u0627\u0644\u0625\u064a\u0645\u064a\u0644":"Copy Email"
-return A.bU(A.b([p,B.eR,o,B.dP,m,B.ka,n,B.Hv,l,B.nH,A.eN(B.aQ,A.b([new A.qN(B.OA,"github.com/mohamedadel289",new A.a9j(b),q),new A.qN(B.qr,"LinkedIn",new A.a9k(b),q),new A.qN(B.OB,k,new A.a9l(this,a,b),q),new A.qN(B.qn,"WhatsApp",new A.a9m(b),q)],j),B.bp,10,10)],j),B.Y,q,B.u,B.A)},
+return A.bU(A.b([p,B.eR,o,B.dP,m,B.ka,n,B.Hv,l,B.nH,A.eN(B.aQ,A.b([new A.qN(B.OA,"github.com/mohamedadel289",new A.a9j(b),q),new A.qN(B.qr,"LinkedIn",new A.a9k(b),q),new A.qN(B.OB,k,new A.a9l(this,a,b),q),new A.qN(B.qn,"WhatsApp (@mohamedadel8887)",new A.a9m(b),q)],j),B.bp,10,10)],j),B.Y,q,B.u,B.A)},
 LV(a,b,c){var s,r,q,p,o,n=null,m=A.bj(24),l=A.cD(c.e,1),k=A.b([new A.dj(0,B.cT,B.o.d_(0.25),B.CF,36)],t.sq),j=t.p,i=A.Iv(A.bj(18),A.i1(B.cb,A.b([A.a9B("assets/profile/mohamed-navy.jpg",B.op,B.d0,B.e1,n,n,n),B.a5d,B.a5e,B.a5c],j),B.a_,B.nK)),h=A.ad("Mohamed Adel Abdelelaty",n,n,n,A.aG(n,n,c.r,n,n,n,n,n,n,n,n,16,n,n,B.aa,n,n,!0,n,n,n,n,n,n,n,n),n,n),g=b.b.ga3()==="ar"?"\u0628\u0643\u0627\u0644\u0648\u0631\u064a\u0648\u0633 \u062d\u0627\u0633\u0628\u0627\u062a \u0648\u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a \u2022 \u0642\u0646\u0627\u060c \u0645\u0635\u0631":"B.Sc. Computers & AI \u2022 Qena, Egypt"
 g=A.dV(A.bU(A.b([h,B.a8A,A.ad(g,n,n,n,A.aG(n,n,c.w,n,n,n,n,n,n,n,n,12.5,n,n,n,n,n,!0,n,n,n,n,n,n,n,n),n,n)],j),B.Y,n,B.u,B.A),1)
 h=c.x
@@ -89278,7 +89279,7 @@ s.ZU(A.aF0(r,r,r,B.ea,B.nJ,B.a_,r,A.ad(this.c.b.ga3()==="ar"?"\u062a\u0645 \u064
 return r},
 $S:0}
 A.a9m.prototype={
-$0(){return this.a.eq("https://wa.me/201024182087")},
+$0(){return this.a.eq("https://wa.me/mohamedadel8887?s=t")},
 $S:0}
 A.a9e.prototype={
 $1(a){return A.dV(new A.FJ(a.a,a.b,null),1)},
