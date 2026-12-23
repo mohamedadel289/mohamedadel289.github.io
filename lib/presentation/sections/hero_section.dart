@@ -275,7 +275,7 @@ class HeroSection extends StatelessWidget {
             ),
             _SocialChip(
               icon: Icons.chat_bubble_outline_rounded,
-              label: 'WhatsApp',
+              label: 'WhatsApp (@mohamedadel8887)',
               onTap: () =>
                   ctrl.openExternalUrl(PortfolioRepository.whatsappUrl),
             ),

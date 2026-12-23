@@ -55,8 +55,9 @@ class _ContactFooterSectionState extends State<ContactFooterSection> {
         : _msgCtrl.text.trim();
 
     final text = '*$subject*\nFrom: $name\n\n$msg';
+    final separator = PortfolioRepository.whatsappUrl.contains('?') ? '&' : '?';
     final url =
-        '${PortfolioRepository.whatsappUrl}?text=${Uri.encodeComponent(text)}';
+        '${PortfolioRepository.whatsappUrl}${separator}text=${Uri.encodeComponent(text)}';
     ctrl.openExternalUrl(url);
   }
 

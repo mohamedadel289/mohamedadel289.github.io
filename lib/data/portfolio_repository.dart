@@ -4,8 +4,9 @@ import '../models/portfolio_models.dart';
 
 class PortfolioRepository {
   static const String email = 'mohamed.adel.abdel.elaty@gmail.com';
-  static const String phoneDisplay = '+20 102 418 2087';
-  static const String whatsappUrl = 'https://wa.me/201024182087';
+  static const String phoneDisplay = '+20 102 418 2087 • @mohamedadel8887';
+  static const String whatsappUsername = '@mohamedadel8887';
+  static const String whatsappUrl = 'https://wa.me/mohamedadel8887?s=t';
   static const String githubUrl = 'https://github.com/mohamedadel289';
   static const String githubReposUrl =
       'https://github.com/mohamedadel289?tab=repositories';
