@@ -423,7 +423,7 @@ class HeroSection extends StatelessWidget {
   ) {
     final items = [
       (
-        '5+',
+        '6+',
         ctrl.tr('Featured Flutter Apps', 'تطبيقات Flutter متكاملة'),
       ),
       (

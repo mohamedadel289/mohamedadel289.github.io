@@ -17,8 +17,9 @@ class ProjectsSection extends StatelessWidget {
     final projects = ctrl.filteredProjects;
     final width = MediaQuery.sizeOf(context).width;
 
+    final count = PortfolioRepository.featuredProjects.length;
     final filters = [
-      ('all', ctrl.tr('All Apps (5)', 'كل التطبيقات (5)')),
+      ('all', ctrl.tr('All Apps ($count)', 'كل التطبيقات ($count)')),
       ('firebase', 'Firebase & Auth'),
       ('bloc', 'Bloc / MVVM'),
       ('rest', 'REST APIs'),
@@ -183,7 +184,7 @@ class ProjectsSection extends StatelessWidget {
                 icon: const Icon(Icons.open_in_new_rounded, size: 16),
                 label: Text(
                   ctrl.tr(
-                    'View All 9 Public Repos',
+                    'View All 10+ Public Repos',
                     'عرض كل المشاريع على GitHub',
                   ),
                 ),

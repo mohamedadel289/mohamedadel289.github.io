@@ -8,7 +8,7 @@ A clean, modular, bilingual (**English / العربية**) developer portfolio b
   - `lib/models/` & `lib/data/` — Strongly-typed immutable models & `PortfolioRepository`.
   - `lib/providers/` — Reactive `PortfolioController` (`Provider` / `ChangeNotifier`) managing `ThemeMode`, `Locale('en')` / `Locale('ar')` (`LTR` / `RTL`), project category filters, and active phone screen indices.
   - `lib/presentation/` — Modular responsive sections & interactive `PhoneMockupWidget` with `AnimatedSwitcher` and full-screen `InteractiveViewer` zoom dialogs.
-- **5 Featured Flutter Projects + 2 Open-Source Mini-Apps:** Real screenshots of **Evently**, **News Reader App**, **Movies Catalog App**, **Islami – Quran App**, and **Spaace 3D**.
+- **6 Featured Flutter Projects + 2 Open-Source Mini-Apps:** Real screenshots of **Shopora – E-Commerce App**, **Evently**, **News Reader App**, **Movies Catalog App**, **Islami – Quran App**, and **Spaace 3D**.
 - **Verified Credentials:** Route Academy Top Achiever Certificate preview + Google Drive verification link + downloadable FlowCV Resume PDF.
 
 ## Run Locally (Development)

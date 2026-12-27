@@ -26,6 +26,7 @@ flutter:
     - assets/profile/
     - assets/cert/
     - assets/docs/
+    - assets/projects/shopora/
     - assets/projects/evently/
     - assets/projects/news/
     - assets/projects/islami/

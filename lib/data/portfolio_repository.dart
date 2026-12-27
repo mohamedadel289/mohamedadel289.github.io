@@ -18,6 +18,95 @@ class PortfolioRepository {
 
   static const List<ProjectModel> featuredProjects = [
     ProjectModel(
+      id: 'shopora',
+      categories: ['bloc', 'rest'],
+      period: '12/2026',
+      repoUrl: 'https://github.com/mohamedadel289/ecommerce-app',
+      badge: LocalizedText(
+        en: 'Clean Layered • DI & JWT Auth',
+        ar: 'معمارية طبقية • DI & JWT Auth',
+      ),
+      title: LocalizedText(
+        en: 'Shopora – Modern E-Commerce App',
+        ar: 'Shopora – تطبيق متجر إلكتروني متكامل',
+      ),
+      summary: LocalizedText(
+        en: 'Responsive cross-platform e-commerce application engineered with a clean feature-first layered architecture, Cubit state management, compile-time Dependency Injection (get_it / injectable), functional error handling (dartz Either), and live JWT REST API authentication.',
+        ar: 'تطبيق تجارة إلكترونية متجاوب مبني بمعمارية Feature-First Layered نظيفة، وإدارة حالة عبر Bloc / Cubit، وحقن الاعتماديات (get_it / injectable)، ومعالجة الأخطاء عبر dartz Either مع ربط التسجيل وتسجيل الدخول بـ JWT REST API.',
+      ),
+      highlights: [
+        LocalizedText(
+          en: 'Integrated live JWT registration & sign-in flows against shopora.studio REST APIs using Dio and persistent local token storage via SharedPreferences.',
+          ar: 'ربط إنشاء الحساب وتسجيل الدخول الفعلي بواجهات JWT REST API عبر مكتبة Dio مع حفظ التوكن محلياً باستخدام SharedPreferences.',
+        ),
+        LocalizedText(
+          en: 'Architected decoupled Remote & Local Data Sources with automated Dependency Injection (get_it & injectable) and functional Either<Failure, T> error handling (dartz).',
+          ar: 'فصل مصادر البيانات المحلية والسحابية مع حقن الاعتماديات التلقائي (get_it & injectable) ومعالجة الأخطاء الوظيفية عبر dartz Either.',
+        ),
+        LocalizedText(
+          en: 'Built promotional banner carousels, multi-level category & subcategory exploration, shopping cart counter & checkout summary, wishlist, and editable user profile.',
+          ar: 'تطوير عروض دعائية متحركة، تصفح متعدد المستويات للأقسام والفئات الفرعية، سلة مشتريات بحساب فوري للإجمالي، المفضلة، والملف الشخصي.',
+        ),
+        LocalizedText(
+          en: 'Designed a cohesive custom vector Shopora brand identity with SVG assets, adaptive launcher icons, Poppins typography, and responsive layouts (flutter_screenutil).',
+          ar: 'تصميم هوية Shopora البصرية بشعارات SVG مخصصة وأيقونات متكيفة وخطوط Poppins وواجهات متجاوبة لجميع الشاشات عبر flutter_screenutil.',
+        ),
+      ],
+      tags: [
+        'Flutter',
+        'Dart',
+        'Bloc / Cubit',
+        'get_it & injectable',
+        'dartz (Either)',
+        'Dio REST API',
+        'JWT Auth',
+        'SharedPreferences',
+        'ScreenUtil',
+      ],
+      screens: [
+        AppScreenItem(
+          label: LocalizedText(en: 'Home', ar: 'الرئيسية'),
+          assetPath: 'assets/projects/shopora/home.png',
+          statusBarColor: Color(0xFFFFFFFF),
+          bottomBarColor: Color(0xFF4F46E5),
+          darkStatusIcons: true,
+        ),
+        AppScreenItem(
+          label: LocalizedText(en: 'Categories', ar: 'الأقسام'),
+          assetPath: 'assets/projects/shopora/categories.png',
+          statusBarColor: Color(0xFFFFFFFF),
+          bottomBarColor: Color(0xFF4F46E5),
+          darkStatusIcons: true,
+        ),
+        AppScreenItem(
+          label: LocalizedText(en: 'Cart', ar: 'السلة'),
+          assetPath: 'assets/projects/shopora/cart.png',
+          statusBarColor: Color(0xFFFFFFFF),
+          bottomBarColor: Color(0xFFFFFFFF),
+          darkStatusIcons: true,
+        ),
+        AppScreenItem(
+          label: LocalizedText(en: 'Profile', ar: 'حسابي'),
+          assetPath: 'assets/projects/shopora/profile.png',
+          statusBarColor: Color(0xFFFFFFFF),
+          bottomBarColor: Color(0xFF4F46E5),
+          darkStatusIcons: true,
+        ),
+        AppScreenItem(
+          label: LocalizedText(en: 'Login', ar: 'تسجيل الدخول'),
+          assetPath: 'assets/projects/shopora/login.png',
+          statusBarColor: Color(0xFF4F46E5),
+          bottomBarColor: Color(0xFF4F46E5),
+        ),
+        AppScreenItem(
+          label: LocalizedText(en: 'Register', ar: 'إنشاء حساب'),
+          assetPath: 'assets/projects/shopora/register.png',
+          statusBarColor: Color(0xFF4F46E5),
+          bottomBarColor: Color(0xFF4F46E5),
+        ),
+      ],
+    ),
+    ProjectModel(
       id: 'evently',
       categories: ['firebase'],
       period: '08/2026 – 11/2026',
@@ -491,7 +580,9 @@ class PortfolioRepository {
       skills: [
         'Bloc / Cubit (flutter_bloc)',
         'Provider',
-        'MVVM Architecture',
+        'Dependency Injection (get_it / injectable)',
+        'Functional Error Handling (dartz)',
+        'MVVM & Layered Architecture',
         'Repository Pattern',
         'Abstract Data-Source',
         'Feature-First Structure',
@@ -505,6 +596,7 @@ class PortfolioRepository {
         ar: 'السحابة وقواعد البيانات',
       ),
       skills: [
+        'JWT Authentication (REST)',
         'Firebase Authentication',
         'Google Sign-In',
         'Cloud Firestore (CRUD)',
